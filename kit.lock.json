@@ -1,0 +1,8 @@
+{
+  "operator/cases.json": "41894c55f6dcd4fa124ccb1789a97afab756d6c074846dfaef0ebef7e86cff92",
+  "operator/fixtures/japan.json": "dbafb86698b967012c0a77f697d16110c120d638a0337d47e4f59513e6dbdc75",
+  "operator/fixtures/recall_10.jsonl": "1f1b775d6d6c958c34e448d9e0e2c8c361a102459afbf2e94f2a44ccb0a60726",
+  "operator/fixtures/recall_10000.jsonl": "0e6a58f10d30e38c839ede0fdbcbb86ad5a0bdca8c9e74cf1409db3dcf052169",
+  "judge/score.cjs": "ef65ed3e72e0409d1a63d0d4de356af08dda223c78c091686bd0a279893f79dc",
+  "judge/rubric.json": "59802f63baf6f9424b964f8a6c7a0ab41bcb7b55ba6a1d19395742ad58069c04"
+}

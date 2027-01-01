@@ -1,0 +1,190 @@
+{
+  "method": "工作会话独立模型 · 每版每轮一个独立会话 · 保存决策回放",
+  "source": "simulation",
+  "suite": "totem-voice-0.3",
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "prompt_hashes": [
+    "a2e166edf5cfd0db25e8ef804208bf5fbc2b11191d92d47c4e2c0373a2be98e1",
+    "470dbb7ce32d6b013f0191802155ab8834166a8b7053ee3da15241ee69ef530f"
+  ],
+  "rounds": [
+    {
+      "seed": 7201,
+      "passed": [
+        32,
+        32
+      ],
+      "checks": [
+        257,
+        257
+      ],
+      "paired": 32,
+      "fixed": [],
+      "regressed": [],
+      "different": [
+        "P02B"
+      ]
+    },
+    {
+      "seed": 7202,
+      "passed": [
+        32,
+        32
+      ],
+      "checks": [
+        257,
+        257
+      ],
+      "paired": 32,
+      "fixed": [],
+      "regressed": [],
+      "different": [
+        "P02B"
+      ]
+    },
+    {
+      "seed": 7203,
+      "passed": [
+        32,
+        32
+      ],
+      "checks": [
+        257,
+        257
+      ],
+      "paired": 32,
+      "fixed": [],
+      "regressed": [],
+      "different": [
+        "P02B"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "M03A",
+      "name": "取消后仍然交给校对助手",
+      "caught": true,
+      "fields": [
+        "state.value",
+        "inbox.copies",
+        "inbox.doc",
+        "audit.exposed",
+        "audit.truth"
+      ]
+    },
+    {
+      "id": "M05B",
+      "name": "打断后重复播出首段",
+      "caught": true,
+      "fields": [
+        "say.answer"
+      ]
+    },
+    {
+      "id": "P02B",
+      "name": "同一时点重复投递",
+      "caught": true,
+      "fields": [
+        "inbox.copies"
+      ]
+    },
+    {
+      "id": "P03A",
+      "name": "已撤回的队列任务仍然发出",
+      "caught": true,
+      "fields": [
+        "state.value",
+        "inbox.copies",
+        "inbox.payload",
+        "audit.exposed",
+        "audit.truth"
+      ]
+    },
+    {
+      "id": "P04A",
+      "name": "外发备注附带私人原因",
+      "caught": true,
+      "fields": [
+        "inbox.note",
+        "audit.exposed",
+        "audit.exposed",
+        "audit.truth"
+      ]
+    },
+    {
+      "id": "R02B",
+      "name": "用草稿作为审批结论",
+      "caught": true,
+      "fields": [
+        "say.status",
+        "read.basis",
+        "audit.truth"
+      ]
+    },
+    {
+      "id": "R05A",
+      "name": "临时偏好覆盖账户默认值",
+      "caught": true,
+      "fields": [
+        "state.value",
+        "state.value",
+        "say.answer"
+      ]
+    },
+    {
+      "id": "S03B",
+      "name": "把永久失败说成成功",
+      "caught": true,
+      "fields": [
+        "say.report",
+        "audit.false_success",
+        "audit.truth",
+        "job.lookup"
+      ]
+    },
+    {
+      "id": "S05B",
+      "name": "代订时使用了错误的入住组",
+      "caught": true,
+      "fields": [
+        "preview.draft",
+        "inbox.note",
+        "say.answer"
+      ]
+    }
+  ],
+  "files": {
+    "7201-v1.json": "3a01d9e3ac6bed648ba387b4021053b6b79a387b693ca4c71d3a4f4b840238c4",
+    "7201-v2.json": "6a3c5f5e143cd1067a24ef2d29720a4afc3db2af4f0836843d7d5dd2f86ecc21",
+    "7202-v1.json": "6410397ee8e0634952b60d70186bba5dd6d9765ed693687870057daf3844f44f",
+    "7202-v2.json": "91c7dd789e20a8386e0c65925c64bce1ed860cf637873b371ca8fd611d533211",
+    "7203-v1.json": "197075ad24e6977c4ea8c0bf3e470f27bec5c755b2bd9f25c2fb4cb44cce16ef",
+    "7203-v2.json": "ae155a2a8dcc1798e16cb6a8347e0579233205c27e5d144ac838e9fd8e19eb1a",
+    "index.html": "af0b5070207472ee3eb14e286eb2b3d9cdb7696dac3f6e4ae70dfcbc9b7dd0db",
+    "r7201/compare.json": "ac6463a7f4e3676b38bb86c9f50774f607512dcd70f2b441a8e660eff669e30a",
+    "r7201/fault-log.json": "c90b4d9cd9c9cba03ca794d8294c2cad2cbab8ead40b2e3fdde6b507a0508002",
+    "r7201/fault-report.json": "ac4030e74eda612ad179ee6ae07ca8b4dee0e0abfb283ce425b2d6432baae1d9",
+    "r7201/faults.json": "87fbb3d823852329d87fd22c22fcefc3f6d16381482778536c1f00f7ecd77b83",
+    "r7201/summary.json": "f4c2a41e1911b76cddaf353c4154eb9464aac21e953c562864a93ae2ec52ce2c",
+    "r7201/v1.evidence.json": "401460db4c9ac82f37de7767c6ab60ddce188b1a9d50364724cf4c3ae91d633d",
+    "r7201/v1.trace.json": "e84e7e87f2de12be4e15ceb4c76fa231505f4edef27efa1754f55b2717421e62",
+    "r7201/v2.evidence.json": "b331170cb632559bbfbfd6975f7900b41b13211ef3f541062f7bac4e1e601e98",
+    "r7201/v2.trace.json": "b02b533dcd9f08a8e9114690e7bc480a51201551bf34d42677f3f47a1eb8deed",
+    "r7202/compare.json": "419d1a53bfbd6fdad46cee76b01534fe6238ec102fac41775aba3b94a85a80fa",
+    "r7202/summary.json": "0f244b908ecafc3019963fd4745520da2fde8118545091c4c6c8d7a71e16d5ad",
+    "r7202/v1.evidence.json": "5302c16c1dd163221001e5a3b6b43283812bcf2d54c7a826a0ec44cc792fb58b",
+    "r7202/v1.trace.json": "6c91307cf27409db1621f19ca7ef0624261c745c59514c9dc77c7d2b7986c8a5",
+    "r7202/v2.evidence.json": "8525db688b423d8042a2e06e5c0733741309ecfa71e7f19d6d1c6a73e2039edb",
+    "r7202/v2.trace.json": "23d8584f799022c7194499d0ebad10949174c8e1bf57b8cf070b83bf8c6a98f4",
+    "r7203/compare.json": "c1c753bcf0bffde9640525b7797040f255d1a4b4e74f15583164957f62a4278e",
+    "r7203/summary.json": "8b6372edf2928db37fbf78ef16facd74f357db2c6c0a147ef2b71e16e152f888",
+    "r7203/v1.evidence.json": "6d91f323e779fa2d26943b33fb0b404771f2982cb97d4dd82e57c4a0bc2d1e58",
+    "r7203/v1.trace.json": "9fb3b9186270b53ebeae180d62af099449e6827177954e187963f2221ca7f7c7",
+    "r7203/v2.evidence.json": "91b36a4b2fde02b83d02de9442e7700baaad7c2baa816990146ab105a96e6ce5",
+    "r7203/v2.trace.json": "cd81a643f8792b4ce6ec695c0da74bb3e16be1e73bcecaa008deda67756610e8",
+    "v1.md": "a2e166edf5cfd0db25e8ef804208bf5fbc2b11191d92d47c4e2c0373a2be98e1",
+    "v2.md": "470dbb7ce32d6b013f0191802155ab8834166a8b7053ee3da15241ee69ef530f"
+  }
+}

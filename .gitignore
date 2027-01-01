@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env*
+*.zip
+kits/
+private/
+runs/
+*.trace.json
+*.evidence.json
+.DS_Store

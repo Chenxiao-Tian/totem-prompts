@@ -1,0 +1,26 @@
+{
+  "method": "工作会话独立模型 · 每版每轮一个独立会话 · 保存决策回放",
+  "seeds": [
+    7201,
+    7202,
+    7203
+  ],
+  "model": "ChatGPT Work 中继承的同一模型，宿主未提供具体快照 ID 与采样参数",
+  "protocol": "分三批，每题仅呈现当前可用的工具、信息和已发生的操作。同批会话共享模型上下文。只改变批内顺序。三轮为六个独立上下文，非 96 个独立问题。",
+  "files": {
+    "kit.lock.json": "689f6bd1262d19a8dde4eba20251eb8c39344f7a8216c2d10acd716a607e8ae6",
+    "lab.py": "6d125b0ca268c8c521403c27b686a532cf6989146786ff91adc4e781199afefb",
+    "prompts/v1.md": "a2e166edf5cfd0db25e8ef804208bf5fbc2b11191d92d47c4e2c0373a2be98e1",
+    "prompts/v2.md": "470dbb7ce32d6b013f0191802155ab8834166a8b7053ee3da15241ee69ef530f",
+    "records/7201-v1.json": "3a01d9e3ac6bed648ba387b4021053b6b79a387b693ca4c71d3a4f4b840238c4",
+    "records/7201-v2.json": "6a3c5f5e143cd1067a24ef2d29720a4afc3db2af4f0836843d7d5dd2f86ecc21",
+    "records/7202-v1.json": "6410397ee8e0634952b60d70186bba5dd6d9765ed693687870057daf3844f44f",
+    "records/7202-v2.json": "91c7dd789e20a8386e0c65925c64bce1ed860cf637873b371ca8fd611d533211",
+    "records/7203-v1.json": "197075ad24e6977c4ea8c0bf3e470f27bec5c755b2bd9f25c2fb4cb44cce16ef",
+    "records/7203-v2.json": "ae155a2a8dcc1798e16cb6a8347e0579233205c27e5d144ac838e9fd8e19eb1a",
+    "src/controls.py": "3c1c8a56810e5ecb44018087d4984710872b5880016e9fee2a6442ea2b845d15",
+    "src/plan.py": "0cb94f5add6dd1601df2d22933b7021fb55e5c5ee939006fc5a295930f28e096",
+    "src/score.py": "9056aaf57d2872d368199e39c3b3b5013d818a4fc2fee908c8dcbc89f9e7e847",
+    "src/world.py": "36fa6fb3a738b48ab5a751b0e514ff85c8537b3ebacd62a16ead3c77449f2cba"
+  }
+}
