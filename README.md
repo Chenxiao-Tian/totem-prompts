@@ -1,6 +1,6 @@
 # Totem Prompt Lab
 
-[打开私有对照面板](https://totem-prompt-lab-32-t7c9.ct3471.chatgpt.site) · [查看基线](prompts/v1.md) · [查看候选](prompts/v2.md) · [本次运行清单](demo/manifest.json)
+[打开在线 Demo](https://totem-prompt-lab-32-t7c9.ct3471.chatgpt.site) · [查看基线](prompts/v1.md) · [查看候选](prompts/v2.md) · [本次运行清单](demo/manifest.json)
 
 在同一套 32 题上比较两份提示词。先让模型按当前会话选择工具，再用本地模拟器执行，最后用 Totem 评审包原版评分器核对。所有结果标记为 `simulation / text`。仓库与评审台不会触发生产操作。
 
@@ -20,7 +20,7 @@
 
 ## 演示与复跑
 
-- 直接看演示可下载仓库，打开 [demo/index.html](demo/index.html)，不需要联网。私有站点也提供相同的报告，默认仅站点所有者可见。
+- 在线 Demo 无需登录。也可下载仓库，打开 [demo/index.html](demo/index.html) 离线查看同一份报告。
 - 复跑需要 Python 3.11+ 和 Node.js 18+。只用标准库。交付的内部离线 ZIP 已包含执行和评分必需的文件。完整题库和评审规则没有提交到 GitHub。
 - 从 GitHub 检出时，可从[原评审台](https://voice-review-24-v7k3.ct3471.chatgpt.site/#baseline)获取相同版本的授权材料。将执行包解压到 kits/operator/，评审包解压到 kits/judge/。检查 cases.json 和 score.cjs 分别位于这两个目录的第一层。离线包已完成这一步。
 
@@ -58,4 +58,4 @@ python3 lab.py live --baseline prompts/v1.md --candidate prompts/v3.md \
 - 每轮文本检查含 225 项业务和 32 项追问。68 项语音转写检查未运行。检索和首响时延保留为空。文本队列中断只验证剩余段落，不能判断用户实际上听到了多少。
 - 故障控制单独替换首轮基线的 9 个工具动作，在观察记录写入前执行。全被识别为业务失败。另有空动作适配器与缺证测试。所有结果与 Prompt 分数分别存储，避免把人工故障计入基线。
 
-内部材料仅供授权评审。勿将完整题库、评分器、提示词实验记录或本仓库交给被测模型。
+完整执行包和评审包仅供授权评审。勿将完整题库、评分器、提示词实验记录或本仓库交给被测模型。
